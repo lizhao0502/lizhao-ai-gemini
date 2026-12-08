@@ -1,0 +1,629 @@
+:::title{nodeId="b85b5c4200694e528c4d2564245417e5"}
+【DESK记忆贴】
+:::
+
+:::paragraph{nodeId="5fa0816ce3434c3586cdfa91e78569db"}
+**保存频率**
+:::
+
+:::table{borderColor="#dddddd" borderStyle="solid" borderWidth=1 responsive=false nodeId="8b6aa07e0f19470cb39ab299d55dcf5f"}
+:::table_row{nodeId="4b14ff5d498d4c8397c1643aefa4f574"}
+:::table_header{colwidth="690" verticalAlign="middle" color="rgb(0, 0, 0)" numCell=false nodeId="a18715038a79427abdc8408bf7933b67"}
+:::paragraph{nodeId="e6f17af03dd54516bbe5c5747e58b45b"}
+**场景**
+:::
+:::
+:::table_header{colwidth="345" verticalAlign="middle" color="rgb(0, 0, 0)" numCell=false nodeId="52497c784e154dc49176bd55c7457c95"}
+:::paragraph{nodeId="e56ffc6aa63f45e1bdae0247a35ff77a"}
+**建议频率**
+:::
+:::
+:::
+:::table_row{nodeId="11de8e602ead4f46bfdb459f7c41200b"}
+:::table_cell{colwidth="690" verticalAlign="middle" color="rgb(0, 0, 0)" numCell=false nodeId="d086069c836940b38c980eb0f80f4597"}
+:::paragraph{nodeId="aa707ce8834047a6b581162e7649e0d2"}
+日常任务
+:::
+:::
+:::table_cell{colwidth="345" verticalAlign="middle" color="rgb(0, 0, 0)" numCell=false nodeId="191d1c8d6aa543c4a6a84d3cc4129a6a"}
+:::paragraph{nodeId="79bee1c5284b4abbad438035a397d231"}
+每天结束保存关键结论
+:::
+:::
+:::
+:::table_row{nodeId="a52a02028c4c4af7a23c48ae5b4ce554"}
+:::table_cell{colwidth="690" verticalAlign="middle" color="rgb(0, 0, 0)" numCell=false nodeId="c11cab525e784d9ab3a06a7b5100c742"}
+:::paragraph{nodeId="01b7dc2d9e124b93a2b6e62ed8d76821"}
+复杂项目
+:::
+:::
+:::table_cell{colwidth="345" verticalAlign="middle" color="rgb(0, 0, 0)" numCell=false nodeId="b2363fc58f194a51bfb353334029dd90"}
+:::paragraph{nodeId="8238894b48f54012861a76e643d98429"}
+每完成一个里程碑保存
+:::
+:::
+:::
+:::table_row{nodeId="f979042ef27b4f4abcda6443bdacd9b1"}
+:::table_cell{colwidth="690" verticalAlign="middle" color="rgb(0, 0, 0)" numCell=false nodeId="04f6cc7177824934942dbe4d8530c8ff"}
+:::paragraph{nodeId="2d9a35af7c4b438b9a1a9efc49626038"}
+重要决策
+:::
+:::
+:::table_cell{colwidth="345" verticalAlign="middle" color="rgb(0, 0, 0)" numCell=false nodeId="476f76677eeb4a7eb2f9249d4803de7a"}
+:::paragraph{nodeId="9250e87382e849b2b4ac89080b28caa0"}
+决策后立即保存
+:::
+:::
+:::
+:::table_row{nodeId="88ddd8a5d5ef4ef4ac70671f4888ea44"}
+:::table_cell{colwidth="690" verticalAlign="middle" color="rgb(0, 0, 0)" numCell=false nodeId="1043404930794b28ab58cda9b4ad4468"}
+:::paragraph{nodeId="cd1a5c6bf6534824a0251fa52a9a0f80"}
+踩坑记录
+:::
+:::
+:::table_cell{colwidth="345" verticalAlign="middle" color="rgb(0, 0, 0)" numCell=false nodeId="962fca0e2de34085bdac9a21a75efdb6"}
+:::paragraph{nodeId="0194223c6ef645b6a3e4cd7772134f86"}
+遇到坑立即记录
+:::
+:::
+:::
+:::
+
+:::horizontal_rule{nodeId="24ef408cc58e4a4c80792f1dc2a267d8"}:::
+
+:::paragraph{align="start" nodeId="20a08ea0f5ac4a589a11afb90e98397b"}
+**保存什么内容**
+:::
+
+:::paragraph{align="start" nodeId="a932760d77e142d1971bdc6f9434daad"}
+不要保存全部对话，只保存：
+:::
+
+:::ordered_list{indent=0 nodeId="bc2248055c6649a3a8d68518ceeb6eb4"}
+:::list_item{level=0 hidden=false nodeId="3c476cb961d34ec49c3e0e73621a2704"}
+:::paragraph{nodeId="800098dc0afe4b388b6735bb4c2fe4b5"}
+**决策记录**：决定了什么、为什么、谁拍的板
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="f5976c056e3e46aa97fa4e336caeb9f4"}
+:::paragraph{nodeId="e468c3f4cb8f4db49655702fc1aa2e50"}
+**关键数据**：数字、日期、负责人
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="c803ed4faa514ab09d41d22a6b2fd65b"}
+:::paragraph{nodeId="a7d37e02216546f481b2931a999ca7af"}
+**踩坑清单**：什么错了、怎么解决的
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="a297d1dad50d4e8ca8da7d8c0119d508"}
+:::paragraph{nodeId="8259c6b05e4041ccb59089e0b97c3ac3"}
+**工作模式**：磨合出的流程、偏好、禁忌
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="b4ef66c9549048aba84bd64a3c0644bf"}
+:::paragraph{nodeId="805089bbab034dcc8c7bb30a76dd78f4"}
+**未完成事项**：待办、卡点、需要跟进的事
+:::
+:::
+:::
+
+:::horizontal_rule{nodeId="288c388b7c5c476bb0ce1a48b8f3f6f7"}:::
+
+:::paragraph{nodeId="9df2b256381447f9a8c83f18d3909a08"}
+**定期总结模板**
+:::
+
+:::paragraph{align="start" nodeId="84cf46947e814a7d8b1ef097757c275d"}
+每次总结用固定格式：
+:::
+
+:::collapse{active nodeId="e411ae04b6144bdd9992cc411235303a" titleNodeId="6e1342529d994a65a25f9ddcbdccf474" contentNodeId="b9f3b9e5acba4ccaac36170136f49ced"}
+2026-03-31
+---
+:::paragraph{nodeId="e29554a48f6140599e34cf30ce4ba368"}
+任务：酒水课程知识点内容设计
+:::
+
+:::paragraph{nodeId="29efb6801e4546bf8311d3ad20025056"}
+关键决策：
+:::
+
+:::bullet_list{indent=0 nodeId="d922b960e6124f9bbfe4fc9ac067dc87"}
+:::list_item{level=0 hidden=false nodeId="7031fac77173443188683dc399958148"}
+:::paragraph{nodeId="5863cc8f7b7c46b69b9adf25fef3caa7"}
+知识点定位：用市面代运营收费类比（3000~6800元/月），引出基础服务的价值感知
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="3c42a5f7ed8b404c80fe9f66ac5d76b6"}
+:::paragraph{nodeId="03f5b0bd00584b3d9503d099e56f62e1"}
+落点：基础服务解决能跑起来，后续投流/活动/数据才是真正花钱的地方
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="2d70ce9953e0461f9af453a67555cf04"}
+:::paragraph{nodeId="6ecc1311b1f0463c86637c1f5055d318"}
+内容结构：痛点→类比→认知建立（跑起来不等于跑好）
+:::
+:::
+:::
+
+:::paragraph{nodeId="ef577edb54214a389f103d6884fe34d1"}
+踩坑记录：
+:::
+
+:::bullet_list{indent=0 nodeId="ff9be57b9a394a27b2c131aa043af830"}
+:::list_item{level=0 hidden=false nodeId="6912d40c460f403b839415c1bc6bb9ca"}
+:::paragraph{nodeId="f1dd07a4e115469a85151894ae94a036"}
+对话折叠后上下文丢失，反复问用户要已有信息
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="842b0417cf6a41378e0dc65e8d5bcbd5"}
+:::paragraph{nodeId="a69dc18213df437687d8969f92243e19"}
+读wiki绕了大圈（oa-skills/km-api均未安装），应直接用catdesk browser-action
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="3b8ad5ada1034725b1687ebcea47ca77"}
+:::paragraph{nodeId="d493c7cc8b914fdead22380f47f89b69"}
+同类方案失败后应尽早换路径，不要反复重试
+:::
+:::
+:::
+
+:::paragraph{nodeId="33df74f908c14995b472395448a21210"}
+待办：
+:::
+
+:::bullet_list{indent=0 nodeId="305b98dd50f74c8790329f0793c7f91e"}
+:::list_item{level=0 hidden=false nodeId="2ad7581698fa4ebe8edac428c91512cf"}
+:::paragraph{nodeId="4e5eb79a668b4182b2d78eeab6033e63"}
+继续推进仓内管理模块内容设计
+:::
+:::
+:::
+
+:::paragraph{nodeId="24d94f8f9df94ec6a9a3ddce6ea6b17c"}
+工作模式更新：
+:::
+
+:::bullet_list{indent=0 nodeId="8fc024eca3544efaad0cd77f643e17fd"}
+:::list_item{level=0 hidden=false nodeId="029c3cb2a9ee4fefbb7a3fafd5f8b19f"}
+:::paragraph{nodeId="158536be6c0f4cff99b5afbecf2d93b2"}
+对话折叠后必须主动读wiki恢复上下文，不能靠记忆
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="0c3de0ba6a044cfb932041111a30bacf"}
+:::paragraph{nodeId="48fc2c1fd91c4895ae46826c50c1c47d"}
+读写wiki统一用catdesk browser-action，不依赖CLI工具链
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="dd51cef547154b52a379d986afd69cd0"}
+:::paragraph{nodeId="a097bb32b2094364bf0b08e43f9d2be5"}
+每日下班前按模板存档到记忆贴
+:::
+:::
+:::
+:::
+
+:::collapse{active nodeId="a1b2c3d4e5f64a5b6c7d8e9f0a1b2c3d" titleNodeId="b2c3d4e5f6a74b5c6d7e8f9a0b1c2d3e" contentNodeId="c3d4e5f6a7b84c5d6e7f8a9b0c1d2e3f"}
+2026-04-10
+---
+:::paragraph{nodeId="d4e5f6a7b8c94d5e6f7a8b9c0d1e2f3a"}
+任务：仓内管理-理论课 完整开发文档 v1.0 定稿
+:::
+
+:::paragraph{nodeId="e5f6a7b8c9d04e5f6a7b8c9d0e1f2a3b"}
+关键决策：
+:::
+
+:::bullet_list{indent=0 nodeId="f6a7b8c9d0e14f5a6b7c8d9e0f1a2b3c"}
+:::list_item{level=0 hidden=false nodeId="a7b8c9d0e1f24a5b6c7d8e9f0a1b2c3d"}
+:::paragraph{nodeId="b8c9d0e1f2a34b5c6d7e8f9a0b1c2d3e"}
+课程结构：WHY(10分) + WHAT(3分) + HOW(38分) + 管理框架(7分) + 收尾(2分)，共60分钟
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="c9d0e1f2a3b44c5d6e7f8a9b0c1d2e3f"}
+:::paragraph{nodeId="d0e1f2a3b4c54d5e6f7a8b9c0d1e2f3a"}
+四大板块：库存管理（重点，12-15分）/ 仓储布局 / 安全管理 / 信息管理
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="e1f2a3b4c5d64e5f6a7b8c9d0e1f2a3b"}
+:::paragraph{nodeId="f2a3b4c5d6e74f5a6b7c8d9e0f1a2b3c"}
+16个场景全部来自wiki真实案例或常见现象，场景→逻辑→标准→异常信号四步结构
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="a3b4c5d6e7f84a5b6c7d8e9f0a1b2c3d"}
+:::paragraph{nodeId="b4c5d6e7f8a94b5c6d7e8f9a0b1c2d3e"}
+评估方案：一级反应层+二级学习层（课中）；三级行为层30/60/90天追踪+四级结果层（课后）
+:::
+:::
+:::
+
+:::paragraph{nodeId="c5d6e7f8a9b04c5d6e7f8a9b0c1d2e3f"}
+踩坑记录：
+:::
+
+:::bullet_list{indent=0 nodeId="d6e7f8a9b0c14d5e6f7a8b9c0d1e2f3a"}
+:::list_item{level=0 hidden=false nodeId="e7f8a9b0c1d24e5f6a7b8c9d0e1f2a3b"}
+:::paragraph{nodeId="f8a9b0c1d2e34f5a6b7c8d9e0f1a2b3c"}
+场景素材中"讲师备注"需提前与业务方确认真实利润数据（场景1，到货晚了一天）
+:::
+:::
+:::
+
+:::paragraph{nodeId="a9b0c1d2e3f44a5b6c7d8e9f0a1b2c3d"}
+待办：
+:::
+
+:::bullet_list{indent=0 nodeId="b0c1d2e3f4a54b5c6d7e8f9a0b1c2d3e"}
+:::list_item{level=0 hidden=false nodeId="c1d2e3f4a5b64c5d6e7f8a9b0c1d2e3f"}
+:::paragraph{nodeId="d2e3f4a5b6c74d5e6f7a8b9c0d1e2f3a"}
+讲师手册 + PPT 课件初稿（第2阶段，3月底→已延期，需重新确认节点）
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="e3f4a5b6c7d84e5f6a7b8c9d0e1f2a3b"}
+:::paragraph{nodeId="f4a5b6c7d8e94f5a6b7c8d9e0f1a2b3c"}
+场景1利润数字与业务方（段亚东）确认真实数据
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="a5b6c7d8e9f04a5b6c7d8e9f0a1b2c3d"}
+:::paragraph{nodeId="b6c7d8e9f0a14b5c6d7e8f9a0b1c2d3e"}
+仓内管理-实操课内容设计（下一阶段启动）
+:::
+:::
+:::
+
+:::paragraph{nodeId="c7d8e9f0a1b24c5d6e7f8a9b0c1d2e3f"}
+工作模式更新：
+:::
+
+:::bullet_list{indent=0 nodeId="d8e9f0a1b2c34d5e6f7a8b9c0d1e2f3a"}
+:::list_item{level=0 hidden=false nodeId="e9f0a1b2c3d44e5f6a7b8c9d0e1f2a3b"}
+:::paragraph{nodeId="f0a1b2c3d4e54f5a6b7c8d9e0f1a2b3c"}
+oa-skills citadel + --mis lizhao24 可正常读写wiki，PATH需手动export
+:::
+:::
+:::
+:::
+
+:::collapse{active nodeId="89b19f79207c4541822d6d97dbc49c0e" titleNodeId="6373e3753cce44cbb9d7d88728d5de65" contentNodeId="97e9bebcac3c4bb086bb677cfab61daa"}
+2026-03-26
+---
+:::paragraph{nodeId="aac77930d9d94758b0452d738d9d23fb"}:::
+
+:::paragraph{nodeId="7c4658b971184587b2357949bb6770a1"}:::
+
+:::paragraph{nodeId="e73adc04c3be4c32a66aedc66194a1ac"}
+任务：新商培训 V2.0 汇报逐字稿 + 新对话交接
+:::
+
+:::paragraph{nodeId="03755269389c43a7a7c222797ef43592"}
+关键决策：
+:::
+
+:::bullet_list{indent=0 nodeId="54f06713abaf4e8f9e9addbfa37bccbc"}
+:::list_item{level=0 hidden=false nodeId="c0dbe450983a4b50bdd9c97e057aa15d"}
+:::paragraph{nodeId="60ac7e08443049e5bfb9435ed0a27ed9"}
+采用三三表述框架（背景-问题-方案）
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="c386a0a3f77448f2baee51eb173fb2ec"}
+:::paragraph{nodeId="d616d3c4bd6d4f56a4a1d9c386c91c9e"}
+区分汇报对象：X2 vs 新商，语气和颗粒度不同
+:::
+:::
+:::
+
+:::paragraph{nodeId="32be2bebdddd4d04b262861b8aed6880"}
+踩坑记录：
+:::
+
+:::bullet_list{indent=0 nodeId="4a5d06a21000499b94871becaecbaebd"}
+:::list_item{level=0 hidden=false nodeId="e8754686be7442eb9eb5d9d0862915db"}
+:::paragraph{nodeId="d732b4d5d45641cb864913e7c62de726"}
+错误1：写成培训宣导，不是汇报
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="bbbdeafb904a4ae9914dac83d8990405"}
+:::paragraph{nodeId="2d78073f2186418bbe5dbcb33799dbcb"}
+错误2：wiki 内容逐字翻译，没按框架重组
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="774693fad7c24e8eb2f5a9570c71a3fe"}
+:::paragraph{nodeId="2911afd04464499a9798b3bab1c06ef4"}
+错误3：对话轮次过多后模型开始幻觉（编造 AI、虚构试点、把加盟商写成 BD）
+:::
+:::
+:::
+
+:::paragraph{nodeId="6b840c12eb9545e4ac1681007223e49b"}
+待办：
+:::
+
+:::bullet_list{indent=0 nodeId="45ebf6272ddd436db54c498775de1b07"}
+:::list_item{level=0 hidden=false nodeId="3a9ae52f7cc7407b9bc2ae599421cdc9"}
+:::paragraph{nodeId="70547a948f3f46a9a9c287c4d68a7806"}
+4 月 15 日试点验证
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="b0ce9e105ae6454aaccaaa8dd8e031c5"}
+:::paragraph{nodeId="f1be6387002f40d99cb5c62043243929"}
+需要 X2 支持：业务方时间、案例数据
+:::
+:::
+:::
+
+:::paragraph{nodeId="13f98e9d0e414de090b3cff28a6f0cb2"}
+工作模式更新：
+:::
+
+:::bullet_list{indent=0 nodeId="c084e5e8949143108c8faf7fcaf40ed4"}
+:::list_item{level=0 hidden=false nodeId="b87e65afdc6540d59709c30b8af304a2"}
+:::paragraph{nodeId="53dc39d270ff4797b257a80cc8715494"}
+汇报必须先确认对象
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="e00e1f292c05484684caf1fefb028b50"}
+:::paragraph{nodeId="e73032501b5441c7b6db524fd91deca0"}
+先给框架再填内容
+:::
+:::
+:::
+:::
+
+:::collapse{active nodeId="4b9b0329a7e34cfab56c4b44d6ad6b31" titleNodeId="9342a0b3e9bf43c9aae57bc772b73f94" contentNodeId="b253e6e002964fcbb7cd79a187afc462"}
+2026-03-27
+---
+:::paragraph{nodeId="90b58ef520c04ee19f76e334e3abe68f"}:::
+
+:::paragraph{nodeId="2bea274be7e143e086b8d081548f95a3"}:::
+
+:::paragraph{nodeId="8f26690c014f4aa7a2ef62ec6c071633"}
+核心任务：《仓内管理-理论》课程设计
+:::
+
+:::paragraph{nodeId="1672302d0cc84620b1f4f996526496c0"}
+课程共识：
+:::
+
+:::bullet_list{indent=0 nodeId="c5a049bc3cd54b6a917a64b6a47dfc0c"}
+:::list_item{level=0 hidden=false nodeId="5039cca6b2ee46b6ad7d750bbea304df"}
+:::paragraph{nodeId="c026f40952064338b7f6ea8b10a247a0"}
+老板视角，不教动作，教管理逻辑（为什么）
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="1970846494164a4a961ac107aec014dd"}
+:::paragraph{nodeId="ffe71f72279d4ec98ec6d7fa8a090775"}
+场景化问题是底层语言，每个知识点必须有场景承载
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="3cf391cef7cf484a9093ec6dc7d1b881"}
+:::paragraph{nodeId="243316dc0c0849b990257fe69353c116"}
+四板块：库存管理、信息管理、仓储布局、安全管理
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="a37843e2357e4a09a3c472530ae7db59"}
+:::paragraph{nodeId="156039c7539f4116847b95aedd42a6ac"}
+宏观结构：WHY(10min) → WHAT(5min) → HOW(35min)，共60min
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="5278aee3a1a04918a5031bb8b6eb7bb3"}
+:::paragraph{nodeId="9511edf560f54b3eaeb2f309bf3b4d26"}
+理论课是实操课的上集，结尾预告实操课
+:::
+:::
+:::
+
+:::paragraph{nodeId="ae79dd99a9514066a118a1909b511156"}
+已读资料：
+:::
+
+:::bullet_list{indent=0 nodeId="4b427f3640c64745b268c98c35abafa1"}
+:::list_item{level=0 hidden=false nodeId="5d47baaf28544e22a04899f0ff73fb6e"}
+:::paragraph{nodeId="b33fc12a831e4f33b5e7691397bb462e"}
+仓内管理赋能客户体验提升.pptx（段亚东，含小美/小团/团团正负案例）
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="c25bb97a0b964204b6df26fa97a09b2f"}
+:::paragraph{nodeId="976aacafdb404350a0d79a555aa0c975"}
+为什么做仓储管理.pptx（段亚东，含运营指标影响数据）
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="8073a4c9f252480aa370643aab3fccc4"}
+:::paragraph{nodeId="457385bd01974c15b51cb6c0c0117177"}
+仓内管理wiki：https://km.sankuai.com/collabpage/2751395125
+:::
+:::
+:::
+
+:::paragraph{nodeId="c172b559771241feb476dced4d05beae"}
+下一步：直接搭大纲，不需要重新解释背景
+:::
+
+:::paragraph{nodeId="3850a9dd1c624aeab96684e6c88f253b"}
+交接文档：/Users/lizhao/Downloads/HANDOVER.md
+:::
+:::
+
+:::collapse{active nodeId="dab984534c90434ab8ad9d705e37a6ef" titleNodeId="1fdeee72c23145159280015c62f09139" contentNodeId="0877fb15bbbb45098c3fe182fa99fcbc"}
+2026-03-27（下午）
+---
+:::paragraph{nodeId="e0cbbe4a9e5e407e95f99d1a08fec2a6"}:::
+
+:::paragraph{nodeId="f83f21608a594672b59470cf9e70a47c"}
+2026-03-27（下午）
+:::
+
+:::paragraph{nodeId="7d614191876149b8a111105f89dd09c5"}:::
+
+:::paragraph{nodeId="d0fe9087fd074de8a856897b9f1cb784"}
+核心任务：《仓内管理-理论》课程大纲填写
+:::
+
+:::paragraph{nodeId="60df7170cf164288832b2c29a97aa981"}
+完成内容：
+:::
+
+:::paragraph{nodeId="572401f80738457495e9becfe2b4b0bb"}
+  - 学城文档 https://km.sankuai.com/collabpage/2753247476 全部填写完毕（自动保存）
+:::
+
+:::paragraph{nodeId="178366bea3d148fc8e28a0f241dc2bf2"}
+  - 生成 MD 文件：/Users/lizhao/Downloads/仓内管理-理论_课程大纲.md
+:::
+
+:::paragraph{nodeId="5909c066b96440968da62795c3837a37"}
+技术经验：
+:::
+
+:::paragraph{nodeId="6c84cfb3ea9146cb83618553c5c1265e"}
+  - 直接写学城表格单元格容易出错（合并单元格/pos偏移），下次改用 updateDocumentByMd 或整体替换 JSON
+:::
+
+:::paragraph{nodeId="5b3cb412a0724f9f8107cc9bdd49d33d"}
+  - 整体替换方案：获取 doc.toJSON() → 修改 → schema.nodeFromJSON() → replaceWith(0, size, newDoc.content)
+:::
+
+:::paragraph{nodeId="a04194de911b4d80941fc65b059f76c4"}
+  - 含中文的内容用 Python json.dumps() 序列化后注入 JS，避免编码问题
+:::
+
+:::paragraph{nodeId="acc4584c95374568ad1a1d6d9d27ceb1"}
+  - 写 wiki 长文字不合适，下次直接生成 MD 文件再手动粘贴或用 updateDocumentByMd
+:::
+
+:::paragraph{nodeId="8448926b13ec4aeca23737d3d41eb382"}
+下一步：
+:::
+
+:::paragraph{nodeId="915269d0101044289e9bdf9e56a8dc1c"}
+  - 搭《仓内管理-理论》PPT 大纲（场景化脚本）
+:::
+
+:::paragraph{nodeId="62b4f5b11c204998a0e5ec969c8d291f"}
+  - 参考资料：段亚东PPT x2 + 仓内管理wiki（2751395125）
+:::
+
+:::paragraph{nodeId="43e3ad0056c1417e8449e998e93e8d1a"}
+交接文档：/Users/lizhao/Downloads/HANDOVER.md
+:::
+:::
+
+:::collapse{nodeId="d9e1633201e442248bdf2a7513df599e" titleNodeId="8150c71c59784dd1b0053c3fc548cfa3" contentNodeId="5983a9ff73f046a4884098aef018daf5"}
+2026-04-03
+---
+:::paragraph{nodeId="91e0c1caa1f0bfd2d665bcb47cc063f1"}
+任务：《行业认知》v5 课程框架重构
+:::
+
+:::paragraph{nodeId="71223b33a82336eb4857fbcb1287c841"}
+关键决策：
+:::
+
+:::paragraph{nodeId="aac29decdca00e26fc328982b04d76be"}
+  - 主线从「为什么选歪马」重构为「你是门店第一经营人」
+:::
+
+:::paragraph{nodeId="a3bd15ba3edc4361fbc50cc4ee323ac7"}
+  - 销售漏斗（曝光→进店→成交→复购）串联四章，每章加「但你需要做什么」
+:::
+
+:::paragraph{nodeId="12bd4c4bdd60812b77dc710c866b1e22"}
+  - 四笔账保留，加「你的动作」列，强化行动导向
+:::
+
+:::paragraph{nodeId="887f7f5ff60af7bdfa7bbefb455b977e"}
+核心产出：
+:::
+
+:::paragraph{nodeId="1461a749180a9e6d500d4537a1125770"}
+  - 行业认知_v5_内容框架.md（含开场、四章、总结、主线逻辑图）
+:::
+
+:::paragraph{nodeId="abb86054ef959e5390b56ae765b1165c"}
+  - 关键句：「风口是真的，但风口不会自动把你吹起来」
+:::
+
+:::paragraph{nodeId="c57379b266867c6890594ea8336646b2"}
+  - 代运营费用类比（3000~6800元/月）作为牵牛花系统价值感知锚点
+:::
+
+:::paragraph{nodeId="c731855216c45b5fc835cc3b9b2f2455"}
+踩坑记录：
+:::
+
+:::paragraph{nodeId="58ef08b1b15e0fccb24ed081e27d849d"}
+  - 学城协同文档走 WebSocket OT，外部 dispatch 会被回滚，需用户手动建展开块后再填内容
+:::
+
+:::paragraph{nodeId="da1d98aa0c079def22391dfa3f042f26"}
+待办：
+:::
+
+:::paragraph{nodeId="56207f815bb616a55f2541b66a854fe4"}
+  - 《行业认知》v5 转 PPT 脚本
+:::
+
+:::paragraph{nodeId="abe40e9a75fa3c98a3deea2b56b948e2"}
+  - 推进《盈利三线》课程设计
+:::
+:::
+
+:::paragraph{nodeId="00138f6f9e4241c4aa29b3cffa88a07f"}:::
+
+:::heading{level=2 nodeId="dfe3d713fe684fd3b14d9feb5f39b41e"}
+常用链接
+:::
+
+:::bullet_list{indent=0 nodeId="7cc660f1d83d49c3bdc2ce2a9386784a"}
+:::list_item{level=0 hidden=false nodeId="83ff3aea55df4d07a586833c7b4cd671"}
+:::paragraph{nodeId="4046143e37a44980beb9328653270991"}
+新商培训V2.0方案：https://km.sankuai.com/collabpage/2743969726
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="00ed1462819744d49482344d15ee1365"}
+:::paragraph{nodeId="6d5028e4feeb4ea3a31e749fe705c50c"}
+周报参考：https://km.sankuai.com/collabpage/2745115110
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="2075638da24c425797a51cbe0a299f9b"}
+:::paragraph{nodeId="fb0f495cae6346b8949cefdef9ed2102"}
+行业认知课程大纲：https://km.sankuai.com/collabpage/2751996739
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="c9344261b3ed4f10a652c09cf6ac3a25"}
+:::paragraph{nodeId="2272004776af41fd81c47f774b224b46"}
+项目管理模板：https://km.sankuai.com/collabpage/2722726473
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="ad1556277ebd48d5b568e236e000fdae"}
+:::paragraph{nodeId="784d2bb598a24ad6898c805eafb8e912"}
+DESK专属目录：https://km.sankuai.com/collabpage/2752916986
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="3551d23b65474817b7172c657bff3458"}
+:::paragraph{nodeId="eadb83f6dae040da8f2500733f1ae5f1"}
+本记忆贴：https://km.sankuai.com/collabpage/2752618084
+:::
+:::
+:::
+
+:::heading{level=2 nodeId="53146bb5826f404fbf40a35460ba9d6b"}
+新对话启动包
+:::
+
+:::ordered_list{indent=0 nodeId="c55bcb84802f48ac97739bf35507497f"}
+:::list_item{level=0 hidden=false nodeId="026e09a68e054dfab004c4c1aac2db6d"}
+:::paragraph{nodeId="51c23f844fca46d29da370d8cd59b110"}
+读取 /Users/lizhao/Downloads/catdesk_context_template.md
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="8d74c875c89e419da60b90ba06010cfd"}
+:::paragraph{nodeId="206aacede0734486ba653727f757e3ad"}
+读取 /Users/lizhao/Downloads/handover_checklist.md
+:::
+:::
+:::list_item{level=0 hidden=false nodeId="9285d8fc1ce64043bce2e8f02209134d"}
+:::paragraph{nodeId="d1b8aabaee564c279d6cda88bf24f8dd"}
+读取本记忆贴：:[link]{href="https://km.sankuai.com/collabpage/2752618084" nodeId="0cc20087f2f44783be1847023305d325" autoUpdate}https://km.sankuai.com/collabpage/2752618084[/link]
+:::
+:::
+:::
